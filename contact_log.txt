@@ -269,3 +269,99 @@
 2026-11-11 16:55:35,911 INFO: 127.0.0.1 - - [11/Nov/2026 16:55:35] "GET /resume HTTP/1.1" 200 -
 2026-11-11 16:55:35,967 INFO: 127.0.0.1 - - [11/Nov/2026 16:55:35] "GET /static/css/styles.css HTTP/1.1" 304 -
 2026-11-11 16:55:35,972 INFO: 127.0.0.1 - - [11/Nov/2026 16:55:35] "GET /static/images/photo.jpg HTTP/1.1" 304 -
+2026-11-11 17:17:43,471 INFO: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-11 17:17:43,471 INFO: Press CTRL+C to quit
+2026-11-11 17:17:43,474 INFO:  * Restarting with stat
+2026-11-11 17:17:44,286 WARNING:  * Debugger is active!
+2026-11-11 17:17:44,289 INFO:  * Debugger PIN: 174-999-226
+2026-11-11 17:21:57,558 INFO:  * Detected change in 'D:\\flask_app_datsio\\run.py', reloading
+2026-11-11 17:21:57,618 INFO:  * Restarting with stat
+2026-11-11 17:21:58,495 WARNING:  * Debugger is active!
+2026-11-11 17:21:58,501 INFO:  * Debugger PIN: 174-999-226
+2026-11-11 17:22:26,003 INFO: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-11 17:22:26,003 INFO: Press CTRL+C to quit
+2026-11-11 17:22:26,005 INFO:  * Restarting with stat
+2026-11-11 17:22:26,923 WARNING:  * Debugger is active!
+2026-11-11 17:22:26,931 INFO:  * Debugger PIN: 174-999-226
+2026-11-11 17:23:40,021 INFO:  * Detected change in 'D:\\flask_app_datsio\\run.py', reloading
+2026-11-11 17:23:40,097 INFO:  * Restarting with stat
+2026-11-11 17:23:40,872 WARNING:  * Debugger is active!
+2026-11-11 17:23:40,877 INFO:  * Debugger PIN: 174-999-226
+2026-11-11 17:23:44,967 INFO:  * Detected change in 'D:\\flask_app_datsio\\run.py', reloading
+2026-11-11 17:23:45,097 INFO:  * Restarting with stat
+2026-11-11 17:23:46,191 WARNING:  * Debugger is active!
+2026-11-11 17:23:46,196 INFO:  * Debugger PIN: 174-999-226
+2026-11-11 17:24:24,818 INFO: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-11 17:24:24,818 INFO: Press CTRL+C to quit
+2026-11-11 17:24:24,821 INFO:  * Restarting with stat
+2026-11-11 17:24:25,589 WARNING:  * Debugger is active!
+2026-11-11 17:24:25,593 INFO:  * Debugger PIN: 174-999-226
+2026-11-11 17:24:41,769 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:41] "GET / HTTP/1.1" 200 -
+2026-11-11 17:24:41,939 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:41] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:24:41,943 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:41] "GET /static/images/photo.jpg HTTP/1.1" 304 -
+2026-11-11 17:24:43,663 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:43] "GET /resume HTTP/1.1" 200 -
+2026-11-11 17:24:43,696 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:43] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:24:43,699 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:43] "GET /static/images/photo.jpg HTTP/1.1" 304 -
+2026-11-11 17:24:43,781 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:43] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:24:45,314 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:45] "GET /contacts HTTP/1.1" 200 -
+2026-11-11 17:24:45,341 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:45] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:24:45,415 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:45] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:24:47,878 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:47] "GET /products/product HTTP/1.1" 200 -
+2026-11-11 17:24:47,911 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:47] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:24:47,911 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:47] "GET /products/static/uploads/laptop.jpg HTTP/1.1" 200 -
+2026-11-11 17:24:47,915 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:47] "GET /products/static/uploads/phone.jpg HTTP/1.1" 200 -
+2026-11-11 17:24:47,932 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:47] "GET /products/static/uploads/pc.jpg HTTP/1.1" 200 -
+2026-11-11 17:24:47,995 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:47] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:24:51,824 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:51] "GET /users/login HTTP/1.1" 200 -
+2026-11-11 17:24:51,853 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:51] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:24:51,951 INFO: 127.0.0.1 - - [11/Nov/2026 17:24:51] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:03,700 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:03] "POST /users/login HTTP/1.1" 302 -
+2026-11-11 17:25:03,723 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:03] "GET /users/profile HTTP/1.1" 200 -
+2026-11-11 17:25:03,740 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:03] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:03,907 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:03] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:06,564 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:06] "GET /users/profile HTTP/1.1" 200 -
+2026-11-11 17:25:06,593 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:06] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:06,682 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:06] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:07,915 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:07] "GET /users/login HTTP/1.1" 200 -
+2026-11-11 17:25:07,946 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:07] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:08,025 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:08] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:08,818 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:08] "GET /users/profile HTTP/1.1" 200 -
+2026-11-11 17:25:08,850 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:08] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:08,943 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:08] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:12,518 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:12] "GET /resume HTTP/1.1" 200 -
+2026-11-11 17:25:12,551 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:12] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:12,558 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:12] "GET /static/images/photo.jpg HTTP/1.1" 304 -
+2026-11-11 17:25:12,627 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:12] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:15,600 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:15] "GET /resume HTTP/1.1" 200 -
+2026-11-11 17:25:15,631 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:15] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:15,636 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:15] "GET /static/images/photo.jpg HTTP/1.1" 304 -
+2026-11-11 17:25:15,727 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:15] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:16,469 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:16] "GET /contacts HTTP/1.1" 200 -
+2026-11-11 17:25:16,495 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:16] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:25:16,574 INFO: 127.0.0.1 - - [11/Nov/2026 17:25:16] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:26:50,967 INFO: 127.0.0.1 - - [11/Nov/2026 17:26:50] "GET /contacts HTTP/1.1" 200 -
+2026-11-11 17:26:51,007 INFO: 127.0.0.1 - - [11/Nov/2026 17:26:51] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:29:23,754 INFO: Contact Form Submission: Name=Діана, Email=diana.datso.24@pnu.edu.ua, Phone=+380686778890, Subject=general, Message=Не відкриваються товари
+2026-11-11 17:29:23,755 INFO: 127.0.0.1 - - [11/Nov/2026 17:29:23] "POST /contacts HTTP/1.1" 302 -
+2026-11-11 17:29:23,773 INFO: 127.0.0.1 - - [11/Nov/2026 17:29:23] "GET /contacts HTTP/1.1" 200 -
+2026-11-11 17:29:23,883 INFO: 127.0.0.1 - - [11/Nov/2026 17:29:23] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:29:31,352 INFO: 127.0.0.1 - - [11/Nov/2026 17:29:31] "GET /contacts HTTP/1.1" 200 -
+2026-11-11 17:29:58,024 INFO: 127.0.0.1 - - [11/Nov/2026 17:29:58] "GET /products/product HTTP/1.1" 200 -
+2026-11-11 17:29:58,067 INFO: 127.0.0.1 - - [11/Nov/2026 17:29:58] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:29:58,072 INFO: 127.0.0.1 - - [11/Nov/2026 17:29:58] "GET /products/static/uploads/laptop.jpg HTTP/1.1" 304 -
+2026-11-11 17:29:58,083 INFO: 127.0.0.1 - - [11/Nov/2026 17:29:58] "GET /products/static/uploads/phone.jpg HTTP/1.1" 304 -
+2026-11-11 17:29:58,085 INFO: 127.0.0.1 - - [11/Nov/2026 17:29:58] "GET /products/static/uploads/pc.jpg HTTP/1.1" 304 -
+2026-11-11 17:30:19,251 INFO: 127.0.0.1 - - [11/Nov/2026 17:30:19] "GET /products/product/1 HTTP/1.1" 200 -
+2026-11-11 17:30:19,333 INFO: 127.0.0.1 - - [11/Nov/2026 17:30:19] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:30:19,336 INFO: 127.0.0.1 - - [11/Nov/2026 17:30:19] "GET /products/static/uploads/laptop.jpg HTTP/1.1" 304 -
+2026-11-11 17:30:35,109 INFO: 127.0.0.1 - - [11/Nov/2026 17:30:35] "GET /products/product/1/edit HTTP/1.1" 200 -
+2026-11-11 17:30:35,183 INFO: 127.0.0.1 - - [11/Nov/2026 17:30:35] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:30:35,187 INFO: 127.0.0.1 - - [11/Nov/2026 17:30:35] "GET /products/static/uploads/laptop.jpg HTTP/1.1" 304 -
+2026-11-11 17:30:40,772 INFO: 127.0.0.1 - - [11/Nov/2026 17:30:40] "GET /products/product/add HTTP/1.1" 200 -
+2026-11-11 17:30:40,851 INFO: 127.0.0.1 - - [11/Nov/2026 17:30:40] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:31:24,059 INFO: 127.0.0.1 - - [11/Nov/2026 17:31:24] "GET /resume HTTP/1.1" 200 -
+2026-11-11 17:31:24,119 INFO: 127.0.0.1 - - [11/Nov/2026 17:31:24] "GET /static/css/styles.css HTTP/1.1" 304 -
+2026-11-11 17:31:24,125 INFO: 127.0.0.1 - - [11/Nov/2026 17:31:24] "GET /static/images/photo.jpg HTTP/1.1" 304 -
