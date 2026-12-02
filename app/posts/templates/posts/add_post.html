@@ -20,6 +20,9 @@
                 </div>
                 {{ render_field(form.publish_date) }}
                 {{ render_field(form.category) }}
+                {{ render_field(form.author_id) }}
+                {{ render_field(form.tags) }}
+                <small class="text-muted d-block mb-3">Утримуйте Ctrl, щоб обрати декілька тегів.</small>
                 <div class="d-flex gap-2 mt-3">
                     {{ form.submit(class="btn btn-primary") }}
                     <a href="{{ url_for('posts.all_posts') }}" class="btn btn-secondary">Return to Posts</a>

@@ -2,10 +2,24 @@ import os
 from flask import Flask, render_template
 from flask_sqlalchemy import SQLAlchemy
 from flask_migrate import Migrate
+from sqlalchemy import MetaData
+from sqlalchemy.orm import DeclarativeBase
 from .config import config
 
-db = SQLAlchemy()
+
+class Base(DeclarativeBase):
+    metadata = MetaData(naming_convention={
+        "ix": "ix_%(column_0_label)s",
+        "uq": "uq_%(table_name)s_%(column_0_name)s",
+        "ck": "ck_%(table_name)s_%(constraint_name)s",
+        "fk": "fk_%(table_name)s_%(column_0_name)s_%(referred_table_name)s",
+        "pk": "pk_%(table_name)s"
+    })
+
+
+db = SQLAlchemy(model_class=Base)
 migrate = Migrate()
+
 
 def create_app(config_name=None):
     if config_name is None:
@@ -21,9 +35,10 @@ def create_app(config_name=None):
     views.init_routes(app)
 
     from app.users import user_bp
+    from app.users import models as user_models
     from app.products import products_bp
     from app.posts import posts_bp
-    from app.posts import models
+    from app.posts import models as post_models
 
     app.register_blueprint(user_bp)
     app.register_blueprint(products_bp)
