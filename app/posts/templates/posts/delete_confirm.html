@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title %}Підтвердження видалення{% endblock %}
+
+{% block content %}
+<div class="container mt-5" style="max-width: 550px;">
+    <div class="card border-danger">
+        <div class="card-body">
+            <h2 class="h4 text-danger">Підтвердження видалення</h2>
+            <p>Ви дійсно хочете видалити пост <strong>"{{ post.title }}"</strong>?</p>
+
+            <form method="POST">
+                <button type="submit" class="btn btn-danger">Так, видалити</button>
+                <a href="{{ url_for('posts.detail_post', id=post.id) }}" class="btn btn-secondary">Скасувати</a>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

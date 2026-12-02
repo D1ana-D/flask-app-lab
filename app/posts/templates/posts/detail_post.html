@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ post.title }}{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <div class="mb-2">
+                <span class="badge bg-primary text-uppercase">{{ post.category }}</span>
+                <span class="text-muted ms-2">Автор: <strong>{{ post.author }}</strong></span>
+                <span class="text-muted ms-2">| Опубліковано: {{ post.posted.strftime('%d.%m.%Y %H:%M') }}</span>
+            </div>
+            <h1 class="card-title h2 mt-2">{{ post.title }}</h1>
+            <hr>
+            <p class="card-text" style="white-space: pre-line;">{{ post.content }}</p>
+            <hr>
+            <div class="d-flex gap-2">
+                <a href="{{ url_for('posts.update_post', id=post.id) }}" class="btn btn-warning">Edit</a>
+                <a href="{{ url_for('posts.delete_post', id=post.id) }}" class="btn btn-danger">Delete</a>
+                <a href="{{ url_for('posts.all_posts') }}" class="btn btn-secondary ms-auto">Back to Posts</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
