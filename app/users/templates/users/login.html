@@ -1,22 +1,33 @@
 {% extends 'base.html' %}
+{% from 'includes/_render_field.html' import render_field %}
 
 {% block title %}Login{% endblock %}
 
 {% block content %}
-<div class="row justify-content-center mt-5">
+<div class="row justify-content-center mt-4">
     <div class="col-md-5">
-        <h2 class="text-center mb-4 text-muted">Login</h2>
-        <form action="{{ url_for('users.login') }}" method="POST" class="card card-body shadow-sm">
-            <div class="mb-3">
-                <label for="username" class="form-label text-muted small">User name</label>
-                <input type="text" class="form-control" id="username" name="username" required>
+        <div class="card shadow-sm">
+            <div class="card-header bg-dark text-white">
+                <h2 class="h4 mb-0 text-center">Вхід</h2>
             </div>
-            <div class="mb-3">
-                <label for="password" class="form-label text-muted small">Password</label>
-                <input type="password" class="form-control" id="password" name="password" required>
+            <div class="card-body">
+                <form method="POST" novalidate>
+                    {{ form.hidden_tag() }}
+                    {{ render_field(form.email) }}
+                    {{ render_field(form.password) }}
+                    <div class="form-check mb-3">
+                        {{ form.remember(class="form-check-input") }}
+                        {{ form.remember.label(class="form-check-label") }}
+                    </div>
+                    <div class="d-grid mt-3">
+                        {{ form.submit(class="btn btn-primary") }}
+                    </div>
+                </form>
             </div>
-            <button type="submit" class="btn btn-info text-white w-100 py-2 mt-2">Sign in</button>
-        </form>
+            <div class="card-footer text-center">
+                <small class="text-muted">Немає акаунта? <a href="{{ url_for('users.register') }}">Зареєструватися</a></small>
+            </div>
+        </div>
     </div>
 </div>
 {% endblock %}
